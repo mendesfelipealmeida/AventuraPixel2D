@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 894758a94c1343e6b5ae72b870155a44
+  - enabled: 1
+    path: Assets/Scenes/CharacterSelection.unity
+    guid: 889229df7c3445edae42d1022405c803
+  - enabled: 1
+    path: Assets/Scenes/Fase1_Floresta.unity
+    guid: 7bb4036ff8f5479dbd9026b0ec086d14
+  - enabled: 1
+    path: Assets/Scenes/Fase2_Caverna.unity
+    guid: b4b03ee1e69940a5b084011d1a359dbb
+  - enabled: 1
+    path: Assets/Scenes/Fase3_Fortaleza.unity
+    guid: 5df4c8f2b31d494c968bdb39e6cd1856
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

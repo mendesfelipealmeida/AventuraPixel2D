@@ -1,0 +1,34 @@
+# Unity caches e configurações locais
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/.backups/
+/.vs/
+/.vscode/
+/.idea/
+
+# Arquivos regenerados pelo Unity e pelo IDE
+/*.csproj
+/*.sln
+/*.slnx
+/*.suo
+/*.user
+
+# Builds locais. O ZIP final é disponibilizado pela Release do GitHub.
+/[Bb]uilds/
+
+# Documentos acadêmicos locais
+/Relatorio_Tecnico.pdf
+/Entrega/
+
+# Credenciais e arquivos locais
+.env
+.env.*
+*.pfx
+*.p12
+*.keystore
+*.jks
+*.tmp
