@@ -59,6 +59,17 @@ O segundo pulo fica disponível novamente após aterrissar. Pule sobre os inimig
 - Universal Render Pipeline (URP) com Renderer 2D, SpriteRenderer, Animation Clips e Animator Controllers.
 - Interface com Unity IMGUI e preferências com PlayerPrefs.
 
-## Capturas do jogo
+## Demonstração visual
 
-A pasta [Screenshots](Screenshots/) está reservada para capturas reais das telas e das fases.
+Capturas reais do jogo em execução, em **1920 × 1080**, com o URP ativo. A navegação pelos menus e o posicionamento em trechos das fases foram automatizados para registrar cada tela.
+
+| | |
+| --- | --- |
+| <img src="Screenshots/01_Menu.png" alt="Menu principal" width="450"><br>Menu principal | <img src="Screenshots/02_Como_Jogar.png" alt="Como jogar" width="450"><br>Como jogar |
+| <img src="Screenshots/03_Configuracoes.png" alt="Configurações" width="450"><br>Configurações | <img src="Screenshots/04_Creditos.png" alt="Créditos" width="450"><br>Créditos |
+| <img src="Screenshots/05_Selecao_Personagens.png" alt="Seleção de personagens" width="450"><br>Seleção de personagens | <img src="Screenshots/06_Floresta_Jogabilidade.png" alt="Floresta · jogabilidade" width="450"><br>Floresta · jogabilidade |
+| <img src="Screenshots/07_Floresta_Concluida.png" alt="Floresta · conclusão" width="450"><br>Floresta · conclusão | <img src="Screenshots/08_Caverna_Jogabilidade.png" alt="Caverna · jogabilidade" width="450"><br>Caverna · jogabilidade |
+| <img src="Screenshots/09_Caverna_Concluida.png" alt="Caverna · conclusão" width="450"><br>Caverna · conclusão | <img src="Screenshots/10_Fortaleza_Jogabilidade.png" alt="Fortaleza · jogabilidade" width="450"><br>Fortaleza · jogabilidade |
+| <img src="Screenshots/11_Vitoria_Final.png" alt="Vitória final" width="450"><br>Vitória final | <img src="Screenshots/12_Game_Over.png" alt="Game Over" width="450"><br>Game Over |
+
+[Ver a lista detalhada de capturas](Screenshots/README.md).
