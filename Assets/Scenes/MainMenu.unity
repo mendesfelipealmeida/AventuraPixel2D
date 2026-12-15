@@ -299,16 +299,16 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9a0c55f918ed40c387667a62a75f098b, type: 3}
   m_Name:
-  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  musicVolume: 0.5
-  effectsVolume: 0.85
-  music: {fileID: 8300000, guid: 9d1ea13cdae14018a117d02798085771, type: 3}
-  jump: {fileID: 8300000, guid: 63c3bf0713164df3918306d509f726aa, type: 3}
-  coin: {fileID: 8300000, guid: bf9b31721e8d48af81f0ca4abf2ccb89, type: 3}
-  enemyDefeated: {fileID: 8300000, guid: 7d72a567f0d344958db441ffe1a5b642, type: 3}
-  lifeLost: {fileID: 8300000, guid: 46e06793fdf14f73ababff9b9eef271e, type: 3}
-  stageComplete: {fileID: 8300000, guid: 34bbc95f5d164097ad8f16159953e954, type: 3}
-  gameOver: {fileID: 8300000, guid: a52fbd1dea4d49c3a95e177a9a1e507f, type: 3}
+  m_EditorClassIdentifier: Assembly-CSharp::GerenciadorAudio
+  volumeMusica: 0.5
+  volumeEfeitos: 0.85
+  musica: {fileID: 8300000, guid: 9d1ea13cdae14018a117d02798085771, type: 3}
+  pulo: {fileID: 8300000, guid: 63c3bf0713164df3918306d509f726aa, type: 3}
+  moeda: {fileID: 8300000, guid: bf9b31721e8d48af81f0ca4abf2ccb89, type: 3}
+  inimigoDerrotado: {fileID: 8300000, guid: 7d72a567f0d344958db441ffe1a5b642, type: 3}
+  vidaPerdida: {fileID: 8300000, guid: 46e06793fdf14f73ababff9b9eef271e, type: 3}
+  faseConcluida: {fileID: 8300000, guid: 34bbc95f5d164097ad8f16159953e954, type: 3}
+  fimDeJogo: {fileID: 8300000, guid: a52fbd1dea4d49c3a95e177a9a1e507f, type: 3}
 --- !u!1 &100000
 GameObject:
   m_ObjectHideFlags: 0
@@ -352,11 +352,11 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4d8f3a6729a645e5a9186c133be2adfd, type: 3}
   m_Name:
-  m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  background: {fileID: 2800000, guid: ac7e9a547e0447fb8f57285256632ce6, type: 3}
+  m_EditorClassIdentifier: Assembly-CSharp::MenuPrincipal
+  fundo: {fileID: 2800000, guid: ac7e9a547e0447fb8f57285256632ce6, type: 3}
   fox: {fileID: 21300000, guid: 899ca2a30da14d98a4f9787c963b1cf6, type: 3}
   luna: {fileID: 21300000, guid: 1238fa20c1727f045b369b76370867bb, type: 3}
-  studentName:
+  nomeAluno:
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

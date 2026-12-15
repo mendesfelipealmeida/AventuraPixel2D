@@ -575,9 +575,9 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2297d983e9d4a0d40af0481719436d6b, type: 3}
   m_Name:
-  m_EditorClassIdentifier: Assembly-CSharp::CharacterSelection
-  foxPrefab: {fileID: 287591153, guid: 398d2c2fa87240ccaaae94358c17b79c, type: 3}
-  lunaPrefab: {fileID: 287591153, guid: 714eaf38d99c4f20a88e2b1c7ef4d939, type: 3}
+  m_EditorClassIdentifier: Assembly-CSharp::SelecaoPersonagem
+  prefabFox: {fileID: 287591153, guid: 398d2c2fa87240ccaaae94358c17b79c, type: 3}
+  prefabLuna: {fileID: 287591153, guid: 714eaf38d99c4f20a88e2b1c7ef4d939, type: 3}
   spawnPoint: {fileID: 810220005}
 --- !u!1 &810220004
 GameObject:

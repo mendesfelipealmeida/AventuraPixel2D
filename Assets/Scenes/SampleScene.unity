@@ -165,13 +165,13 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4c6d01e35b791574daee8038865b6b61, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  moveSpeed: 6
-  jumpSpeed: 10
-  groundLayers:
+  m_EditorClassIdentifier: Assembly-CSharp::ControladorPersonagem
+  velocidadeMovimento: 6
+  velocidadePulo: 10
+  camadasSolo:
     serializedVersion: 2
     m_Bits: 4294967291
-  groundCheckDistance: 0.08
+  distanciaVerificacaoSolo: 0.08
 --- !u!50 &287591154
 Rigidbody2D:
   serializedVersion: 5
